@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Japanese New Year · January 1, 2027</title>
+<meta name="description" content="A New Year’s meal for six, from ozoni to tempura soba. Browse the menu, shopping list, recipes and cooking plan.">
+<meta name="theme-color" content="#faf6eb">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Ccircle cx='20' cy='20' r='18' fill='%23bc3825'/%3E%3C/svg%3E">
+<style>
+:root{--paper:#faf6eb;--ink:#192e39;--rust:#ad3523;--mute:#586260;--rule:#d9d4c5;--serif:Georgia,'Times New Roman',serif}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{background:var(--paper);color:var(--ink);margin:0;font:16px/1.52 -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}
+a{color:var(--rust);text-underline-offset:4px}
+button,input{font:inherit;color:inherit}
+button{border:none;background:none;cursor:pointer;padding:0}
+a,button,label{touch-action:manipulation}
+button:focus-visible,a:focus-visible,input:focus-visible,summary:focus-visible{outline:2px solid var(--rust);outline-offset:2px}
+svg{display:block;flex:none}
+.wrap{width:min(100% - 40px,920px);margin:auto}
+.bar,.row,nav .wrap,.share,.brand,.dish,.tools,label{display:flex;align-items:center}
+.bar,.row,.tools{justify-content:space-between;gap:12px}
+.bar{height:66px;border-bottom:1px solid var(--rule)}
+.brand,.over{font-size:11px;letter-spacing:.15em;font-weight:650;text-transform:uppercase}
+.brand{gap:10px}
+.share{gap:7px;font-weight:550;font-size:14px;min-height:44px}
+.share:hover,.dish:hover h3,nav a:hover{color:var(--rust)}
+.hero{position:relative;display:flex;align-items:center;padding:30px 0 36px;isolation:isolate}
+.landscape{position:absolute;right:0;bottom:0;width:54%;z-index:-1}
+.over{color:var(--rust)}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{font-family:var(--serif);font-weight:400;line-height:1.08;letter-spacing:-.035em}
+h1{font-size:clamp(54px,8vw,84px);line-height:.98;margin:12px 0 18px}
+.hero p{color:var(--mute);font-size:15px}
+nav{position:sticky;top:0;background:var(--paper);border-block:1px solid var(--rule);z-index:3}
+nav .wrap{justify-content:space-between;max-width:920px}
+nav a{color:var(--mute);font-size:15px;text-decoration:none;padding:16px 0 13px;border-bottom:3px solid transparent;font-weight:550}
+nav [aria-current]{color:var(--rust);border-color:currentColor}
+main{padding:32px 0 60px;min-height:85vh}
+h2{font-size:clamp(32px,5vw,44px)}
+h3{font-size:25px}
+.intro{margin:9px 0 22px;color:var(--mute);max-width:620px}
+.group{margin-top:32px;padding-bottom:10px;border-bottom:1px solid var(--ink)}
+.dish{gap:18px;color:inherit;text-decoration:none;border-bottom:1px solid var(--rule);padding:18px 0}
+.dish>div{flex:1}
+.dish p,.sub,small{font-size:14px;color:var(--mute)}
+.dish p{margin-top:5px}
+.dish .qty{color:var(--mute);font-size:14px}
+.dish .art{width:86px}
+.jp{display:inline-block;font:14px serif;color:var(--rust);margin-left:10px;letter-spacing:.04em}
+.chev{color:var(--rust);width:17px}
+.note{padding:18px 20px;background:#eeeadd;margin-top:24px;font-size:15px}
+.note p+p{margin-top:10px}
+.tools{margin:18px 0 8px;flex-wrap:wrap;font-size:14px}
+.minor{color:var(--rust);min-height:44px;text-decoration:underline;text-underline-offset:4px}
+progress{width:100%;height:5px;display:block;appearance:none;border:none;background:var(--rule);accent-color:#335947}
+progress::-webkit-progress-bar{background:var(--rule)}
+progress::-webkit-progress-value{background:#335947}
+progress::-moz-progress-bar{background:#335947}
+label{cursor:pointer;gap:14px;min-height:54px;padding:12px 0;border-bottom:1px solid var(--rule)}
+input{accent-color:#335947;flex:none;width:21px;height:21px;margin:0;cursor:pointer}
+input:checked~span{color:var(--mute);text-decoration:line-through}
+label span:last-child{margin-left:auto;text-align:right;color:var(--mute);font-size:14px;max-width:43%}
+label .jp{margin-left:5px}
+summary{cursor:pointer;padding:16px 0;font-weight:600}
+details{border-bottom:1px solid var(--rule)}
+details p{margin-bottom:14px}
+.cost{padding:10px 0;border-top:1px solid var(--rule)}
+.recipe{max-width:690px;margin:auto}
+.recipe h3{margin:28px 0 10px}
+.recipe .title{margin:6px 0 16px}
+.recipe .art{width:100px}
+ul,ol{list-style:none;padding:0;margin:0}
+li{padding:9px 0;border-bottom:1px solid var(--rule)}
+ol{counter-reset:n}
+ol li{position:relative;padding:16px 0 16px 38px;counter-increment:n}
+ol li:before{content:counter(n,decimal-leading-zero);position:absolute;left:0;color:var(--rust);font:20px var(--serif)}
+.next{border-top:1px solid var(--rule);margin-top:32px;padding-top:18px}
+.next a{padding:10px 0}
+.time{display:grid;grid-template-columns:125px 1fr;gap:12px;padding:18px 0;border-bottom:1px solid var(--rule)}
+.time b{color:var(--rust);font-size:14px}
+footer{text-align:center;padding:26px 0;border-top:1px solid var(--rule);color:var(--mute);font-size:13px}
+#toast{position:fixed;bottom:26px;left:50%;transform:translateX(-50%);background:var(--ink);color:white;padding:12px 20px;z-index:6;width:max-content;max-width:90vw}
+#toast:empty{display:none}
+body.inner .hero{display:none}
+body.inner .bar{border:0}
+@media(max-width:680px){
+.bar{height:56px}.hero{padding:24px 0 32px}.landscape{width:56%;right:-14px}
+h1{font-size:clamp(41px,11.5vw,62px);margin:10px 0 14px}
+.hero p{font-size:13px}.brand,.over{font-size:10px}.brand{gap:7px}
+main{padding-top:24px}.intro{font-size:15px;margin-bottom:14px}.group{margin-top:26px}
+nav a{font-size:14px;padding:14px 0 11px}
+.dish{gap:10px;padding:15px 0}.dish .art{width:66px}
+.dish p{font-size:14px;line-height:1.4}
+.dish .qty{display:block;font-size:12px;margin-top:5px;color:var(--rust)}
+h3{font-size:23px}.jp{font-size:12px;margin-left:6px}
+.time{grid-template-columns:87px 1fr}.recipe .art{width:72px}
+label{gap:10px;font-size:15px}label .jp{display:block;margin:4px 0 0}
+}
+@media(min-width:681px){.dish>div{display:grid;grid-template-columns:1fr auto;align-items:center}.dish .qty{grid-area:1/2/3/3}.dish p{grid-column:1}}
+@media(max-width:365px){.wrap{width:calc(100% - 30px)}.dish .art{width:52px}nav a{font-size:13px}.landscape{width:51%}}
+</style>
+</head>
+<body>
+<header class="wrap">
+<div class="bar">
+<div class="brand"><svg width="28" height="28" viewBox="-20 -20 40 40" fill="#b43826" aria-hidden="true">
+<circle id="petal" cy="-10" r="8.5"/><use href="#petal" transform="rotate(72)"/><use href="#petal" transform="rotate(144)"/><use href="#petal" transform="rotate(216)"/><use href="#petal" transform="rotate(288)"/><circle r="5" fill="#faf6eb"/><circle r="2"/></svg>January 1, 2027</div>
+<button class="share" id="share"><svg width="18" height="19" viewBox="0 0 20 22" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M10 14V1m-4 4 4-4 4 4M6 9H2v11h16V9h-4"/></svg>Share</button>
+</div>
+<div class="hero">
+<div><div class="over" lang="ja">謹 賀 新 年</div>
+<h1>Japanese<br>New Year</h1>
+<p>Six adults &amp; a little one</p></div>
+<svg class="landscape" viewBox="0 0 540 320" aria-hidden="true">
+<defs>
+<linearGradient id="sun" x2="0" y2="1"><stop stop-color="#cb3523"/><stop offset="1" stop-color="#e86735"/></linearGradient>
+<linearGradient id="mt" x2="0.2" y2="1"><stop stop-color="#163855"/><stop offset=".64" stop-color="#416481"/><stop offset="1" stop-color="#bfcac4"/></linearGradient>
+<filter id="grain"><feTurbulence baseFrequency=".52" numOctaves="3" stitchTiles="stitch"/></filter>
+<g id="pine" fill="#173e41"><path d="M-3 0 0-68 4 0M0-40l-26-19 27 15 21-17-20 21M2-23l-32-12L1-27l31-16z"/>
+<path d="M-21-63q1-7 7-7 5-12 12-8 10-10 17 4 9 4 8 9zM-40-53q3-7 9-7 8-14 16-2 9 1 10 7zM3-51q6-7 10-6 9-15 17-3 7 0 10 7zM-49-32q2-10 11-10 5-11 15-6 7-3 10 5 11 1 14 8zM6-36q6-9 14-8 9-14 17-4 8-3 14 9z"/></g>
+</defs>
+<circle cx="336" cy="134" r="108" fill="url(#sun)"/>
+<path fill="#e0bd79" d="M28 126h158q9 4 0 7h-22q-6 3 0 5h73q9 4 0 7H96q-9-3 0-7h29q6-2 0-5H28q-9-3 0-7M378 93h136q7 3 0 6h-65q-7 3 0 6h33q9 4 0 6H354q-5-2 0-6h45q7-3 0-6h-21q-8-3 0-6"/>
+<path fill="url(#mt)" d="M0 290q104-26 172-75l45-34 33-33 11 2 9-3 13 3 10-1 35 37q58 55 186 102z"/>
+<path fill="#fffbed" d="m166 220 51-39 33-33 11 2 9-3 13 3 10-1 35 37 48 37-54-28 16 23-41-40 13 28-19-17 1 14-15-30-2 15-7-23-12 42-3-24-10 19 2-26-18 29 3-18-39 34 22-25z"/>
+<path fill="#284c67" d="m251 190-54 72-42 12 59-45-7 12zm-22 34-23 35-11 2zm64-24 35 48-20-12z"/>
+<path fill="#e8d1a1" d="M46 267h134q10 4 0 7h-26q-8 3 0 6h70q7 4 0 6H55zM318 247h177v10H365q-9 4 0 6h50v7H296q-8-4 0-6h31q10-4 0-7h-9q-10-5 0-10"/>
+<path fill="#738f86" d="M0 282q66-22 159 11t171-1q104-36 210-75v103H0z"/>
+<path fill="#244d50" d="M0 300q76-35 201 20H0zm241 20q95-12 157-42t142-21v63z"/>
+<use href="#pine" transform="translate(470 280) scale(1.25)"/><use href="#pine" transform="translate(414 281) scale(.73)"/><use href="#pine" transform="translate(368 300) scale(.46)"/><use href="#pine" transform="translate(94 300) scale(.6)"/><use href="#pine" transform="translate(134 304) scale(.39)"/>
+<path fill="#192e39" d="M84 70q22-2 28 6 7-14 34-17-24 7-33 26-13-14-29-15m68 19q13-2 19 4 5-9 20-10-14 6-19 16-10-8-20-10m30-44q10-3 17 2 6-8 19-8-15 4-18 13-9-6-18-7"/>
+<clipPath id="disc"><circle cx="336" cy="134" r="108"/></clipPath><rect width="540" height="320" clip-path="url(#disc)" filter="url(#grain)" opacity=".17" style="mix-blend-mode:multiply"/>
+</svg>
+</div>
+</header>
+<nav><div class="wrap"><a href="#menu">Menu</a><a href="#shopping">Shopping list</a><a href="#recipes">Recipes</a><a href="#timing">Timeline</a></div></nav>
+<main class="wrap" id="main"></main>
+<footer>あけましておめでとうございます<br>Happy New Year</footer>
+<div role="status" id="toast"></div>
+<script>
+const shop=[
+['Produce',`Daikon|大根|1 large
+Carrots|にんじん|3
+Japanese sweet potato|さつまいも|1 large
+Kabocha squash|かぼちゃ|¼–½ squash
+Japanese eggplant|なす|2
+Shishito peppers|ししとう|1 bag
+Fresh shiitake|しいたけ|6–8
+Shimeji mushrooms|しめじ|1 pack
+Komatsuna or spinach|小松菜|1 bunch
+Mitsuba|三つ葉|1 bunch
+Scallions|ねぎ|1 bunch
+Yuzu or lemon|ゆず|1–2
+Ginger|生姜|1 small piece`],
+['Seafood, meat & eggs',`Raw tail-on shrimp, 16/20 count|えび|1½ lb · need 18
+Boneless skinless chicken thighs|鶏もも肉|1 lb
+Eggs|卵|1 dozen
+Red & white fish cakes|紅白かまぼこ|1 log each`],
+['Rice, noodles & mochi',`Japanese short-grain rice|コシヒカリ|300 g + extra
+Dried soba|そば|400–500 g
+Plain mochi blocks|切り餅|6 or more
+Seasoned tofu pockets|味付けいなり揚げ|12–16
+Toasted white sesame|いりごま|1 small pack`],
+['Stock & seasonings',`Awase dashi packets|だしパック|For 3½ liters
+Japanese soy sauce|醤油|1 bottle
+Light-colored soy sauce|薄口醤油|Optional
+Hon mirin|本みりん|1 bottle
+Cooking sake|料理酒|1 bottle
+Unseasoned rice vinegar|米酢|1 bottle
+Shichimi togarashi|七味唐辛子|1 jar
+Wasabi|わさび|1 tube
+Sushi ginger|ガリ|1 pack
+Sugar|砂糖|½ cup
+Salt|塩|1 container`],
+['For frying',`Tempura flour mix|天ぷら粉|400–500 g
+Potato starch|片栗粉|1 small bag
+Neutral frying oil||2 liters
+Ice||As needed
+Paper towels||1 roll`],
+['Prepared foods',`Assorted nigiri|握り寿司|12 pieces
+Assorted maki|巻き寿司|12 pieces
+Sweet black soybeans|黒豆|150–200 g
+Sweet rolled omelet|伊達巻|1 roll
+Japanese pickles|漬物|1 pack
+Sweet chestnut mash|栗きんとん|Optional · 1 tub
+Kelp rolls|昆布巻き|Optional · 1 pack`]
+];
+const sides=[
+['Assorted sushi','寿司','12 nigiri and 12 maki. Include cooked shrimp, tamago, cucumber and avocado.'],
+['Kuromame','黒豆','Glossy sweet black soybeans for health and diligence.'],
+['Datemaki','伊達巻','A sweet rolled omelet shaped like a scroll, a wish for learning.'],
+['Kamaboko','紅白かまぼこ','Alternate red and white slices of fish cake for a festive platter. Reserve 18 slices for the hot dishes.'],
+['Tsukemono','漬物','A small plate of crisp Japanese pickles.'],
+['Kuri kinton','栗きんとん','Optional · Golden chestnuts in sweet potato mash for prosperity.'],
+['Kobumaki','昆布巻き','Optional · Simmered kelp rolls for happiness.']
+];
+const dishes=[
+['ozoni','Ozoni','お雑煮','Toasted mochi, chicken and greens in a clear yuzu-scented broth','6 bowls','35 min','ozoni',
+'6 plain kiri mochi blocks|6 cups dashi|¾ lb boneless chicken thighs|3 tbsp sake, divided|1½ tbsp soy sauce|½ bunch komatsuna or spinach|1 carrot, sliced into rounds|6 slices kamaboko|6 sprigs mitsuba, yuzu zest and salt',
+'Cut the chicken into small pieces. Toss with a pinch of salt and half the sake. Refrigerate for 15 minutes.|Blanch the greens in boiling water for 1 minute. Chill in cold water, squeeze dry and cut into short lengths.|Bring the dashi to a gentle boil. Add chicken and carrot, skim the surface and simmer for 7–10 minutes, until the chicken reaches 165°F.|Stir in soy sauce and the rest of the sake. Simmer briefly, then taste before adding salt.|Toast the mochi in a toaster oven or under a broiler until puffed and golden. Watch closely so it doesn’t burn.|Place one block in each adult bowl. Add chicken, carrot, greens and fish cake. Ladle in broth and finish with mitsuba and a little yuzu zest.',
+'For a young child, set aside some tender carrot and chicken before seasoning. Leave the mochi out entirely.'],
+['chawanmushi','Chawanmushi','茶碗蒸し','Savory steamed egg custard with shrimp and mushrooms','6 cups','40 min','chawanmushi-with-shrimp',
+'3 large eggs|1½ cups cooled dashi|1½ tsp each mirin and light-colored or regular soy sauce|¼ tsp salt, only if needed|6 shrimp, peeled, deveined and tails removed|3 fresh shiitake, thinly sliced|½ pack shimeji, trimmed and separated|6 thin slices kamaboko|6 small sprigs mitsuba',
+'Lightly beat the eggs with chopsticks, keeping bubbles to a minimum. Stir in the cool dashi, mirin, soy sauce and salt.|Strain through a fine sieve into a jug.|Divide shrimp, mushrooms and fish cake among six small heatproof ramekins. Pour in custard, skim any bubbles and cover each cup snugly with foil.|In a wide pot, bring enough water to reach halfway up the cups to a boil. Turn the heat down to its lowest setting before lowering in the ramekins.|Cover the pot and cook gently for 25–30 minutes. Keep the water below a boil. Check that the center reaches 160°F and the shrimp are opaque and cooked through.|Lift the cups out carefully. Uncover and garnish with mitsuba.',
+'Check that all six ramekins fit in the pot before you begin. If needed, use two pots.'],
+['tempura','Tempura','天ぷら','Crisp shrimp, sweet potato, kabocha, eggplant and shishito','36 pieces','45 min','shrimp-tempura',
+'12 large raw tail-on shrimp|6 rounds Japanese sweet potato|6 slices kabocha, seeds removed|6 wedges Japanese eggplant|6 shishito peppers|250 g tempura flour mix|Ice-cold water as directed on the bag|Potato starch for dusting|Neutral oil for frying',
+'Make the dipping sauce below before heating the oil.|Peel and devein the shrimp, leaving tails on. Score the underside lightly in a few places and gently straighten. Pat dry, including the tails.|Slice the sweet potato and kabocha ¼ inch thick. Soak sweet potato in water for 15 minutes. Pierce the peppers and thoroughly dry all the vegetables.|Heat 1½ inches of oil in a deep heavy pot, leaving plenty of room above it. Prepare a rack for draining.|Just before frying, briefly stir the mix with ice-cold water according to the package. A few lumps are fine. Lightly dust each piece with potato starch and dip in batter.|Fry in small batches at 320°F. Allow 3–4 minutes for the sweet potato and kabocha, until tender. Skim loose crumbs between batches.|Raise to 340°F. Fry eggplant for about 2 minutes and shishito for 30–60 seconds.|At 350°F, fry the shrimp last, about 2–3 minutes until opaque and cooked through. Drain on the rack and serve right away.',
+'For tentsuyu, simmer 1 cup dashi, 4 tbsp soy sauce, 3 tbsp mirin and 1 tbsp sugar until dissolved. Serve warm with grated daikon and fresh ginger.'],
+['soba','Hot soba','温かいそば','Buckwheat noodles in dashi with scallions and fish cake','6 small bowls','20 min','soba-noodle-soup',
+'360 g dried soba|5 cups dashi|4 tbsp each soy sauce and mirin|2 tbsp sake|3 scallions, thinly sliced|6 slices kamaboko|Salt and shichimi togarashi to taste',
+'Simmer dashi, soy sauce, mirin and sake together for a few minutes. Taste and salt if needed. Keep hot.|Boil the soba in a separate pot of unsalted water according to the package.|Drain and rinse well under cold water, gently rubbing away any surface starch.|Briefly dip the noodles back into hot water. Drain and divide among six bowls.|Pour over the broth and top with scallions and fish cake. Pass the shichimi at the table.',
+'Serve the tempura on a separate platter so each person can add it to the broth while it’s still crisp.'],
+['inari','Inari sushi','いなり寿司','Sweet tofu pockets filled with sesame sushi rice','12 pieces','20 min + rice','inarizushi',
+'12 seasoned inari-age pockets|300 g uncooked Japanese short-grain rice (2 rice cooker cups)|4 tbsp unseasoned rice vinegar|2 tbsp sugar|1 tsp Diamond Crystal kosher salt or ½ tsp table salt|1 tbsp toasted white sesame seeds',
+'Rinse the rice, drain and cook using the sushi setting or package directions.|Warm the vinegar, sugar and salt just until dissolved.|Spread the hot rice in a wide bowl. Drizzle with the vinegar mixture and fold with a slicing motion, keeping the grains intact.|Fold in sesame seeds. Cool to lukewarm and divide into 12 portions of about 55 g.|Gently squeeze excess seasoning from the pockets. Ease open the seams with your fingertips.|Fill each pocket with rice, fold the edges underneath and arrange with pickled ginger.',
+'Look for ready-seasoned inari-age. Plain aburaage needs to be simmered in seasoning first.'],
+['namasu','Kohaku namasu','紅白なます','Daikon and carrot ribbons in sweet rice vinegar','6 portions','20 min + chill','namasu-daikon-and-carrot-salad',
+'400 g daikon|85 g carrot|1 tsp kosher salt for the vegetables|1½ tbsp each rice vinegar and sugar|1 tbsp water|Pinch of salt and optional yuzu zest',
+'Peel the daikon and carrot. Cut into fine matchsticks.|Toss with the teaspoon of salt and gently massage. Set aside for 10 minutes.|Squeeze the vegetables in small handfuls to remove excess water.|Stir together the vinegar, sugar, water and a pinch of salt until dissolved.|Toss with the vegetables. Cover and chill overnight. Add a little yuzu zest before serving.',
+'Make this first. A night in the fridge gives the vegetables time to absorb the dressing.']
+];
+const plan=[
+['December 31 · The day before',[
+['Start here','Make the namasu and refrigerate overnight. Check for six heatproof cups, a wide pot, fine sieve, thermometer and wire rack.'],
+['Dashi','Prepare 3½ liters of stock following the packet instructions. Reserve 6 cups for ozoni, 1½ for custard, 5 for soba and 1 for tentsuyu.'],
+['Broths','Make the soba broth and tempura sauce. Cook the ozoni base with chicken and carrots. Save the greens, mochi and garnish for tomorrow.'],
+['Chill','Divide hot liquids among shallow containers and refrigerate promptly. Keep the custard stock separate and unseasoned.'],
+['Prep','Wash the produce. Trim mushrooms and slice the fish cakes. Clean the shrimp and keep 6 for custard and 12 for frying, covered and chilled.']]],
+['January 1 · Before the meal',[
+['2 hours','Start the rice. Arrange same-day sushi pickup and keep sushi chilled until serving.'],
+['90 min','Season the rice, let it cool briefly and fill the inari pockets. Cover and refrigerate until serving.'],
+['75 min','Arrange the osechi sides and pickles. Slice the frying vegetables. Keep the chilled foods in the fridge.'],
+['60 min','Strain the custard, fill the ramekins and cover them. Set up the water bath.'],
+['40 min','Start the chawanmushi. Soak the sweet potato for 15 minutes, then pat it completely dry.'],
+['25 min','Reheat the ozoni base to a boil. Blanch the greens. Set out the garnishes and small dipping bowls.'],
+['10 min','Check the custards, toast the mochi and arrange sushi, inari and sides. Set aside a child’s portion without mochi.']]],
+['At the table',[
+['First course','Serve sushi and sides with the hot ozoni and chawanmushi.'],
+['While eating','Warm the soba broth and dipping sauce. Bring noodle water to a boil. Mix cold batter and fry vegetables, then shrimp. Have a helper cook the soba or wait until the frying is done.'],
+['To finish','Rinse and rewarm the noodles. Pour over broth and bring out the tempura on a separate platter.']]]
+];
+const bowl='<path fill="#262f36" d="M32 53h26v8H32z"/><path fill="#ae3827" d="M5 27q3 31 40 31t40-31"/><path d="M7 34q9 19 46 22Q19 62 7 34" fill="#84261e"/><ellipse cx="45" cy="27" rx="40" ry="15" fill="#38292a"/><ellipse cx="45" cy="29" rx="36" ry="11" fill="#ce8642"/>'
+const art=[
+bowl+'<path d="m27 16 21-5 9 13-24 6z" fill="#fff9e6" stroke="#c38c4d" stroke-width="2"/><path d="m33 30 24-6v6l-24 5" fill="#e5c695"/><path d="M25 32q-18-7-10-12 10-1 10 12-2-19 7-11l-2 13" fill="#446344"/><path d="M64 25q-13-8-3-10 5-7 8 2 11 2 2 7 3 11-7 1" fill="#eb5427"/><circle cx="65" cy="21" r="2" fill="#ffe8a0"/>',
+'<path d="M15 18h60l-6 35q-22 13-48 0z" fill="#e7e3cf" stroke="#426284" stroke-width="2"/><path d="M21 47q23 10 48 0m-47 4q23 10 46 0" stroke="#456184" fill="none" stroke-width="2"/><ellipse cx="45" cy="19" rx="30" ry="12" fill="#f8dd91" stroke="#456184" stroke-width="2"/><path d="M32 22q-9-12 5-9l10 8" fill="#85512d"/><path d="M50 23q14-17 12-3l-7 4" fill="#ed7951"/><path d="M40 26q-14-9-16-3 10 8 16 3l7-10q9 1-7 10" fill="#547044"/><path d="M30 33l4 7-5 4-3-7zm16 1 5 6-5 7-5-7zm15-1 4 4-4 7-4-4" fill="#426284"/>',
+'<ellipse cx="45" cy="46" rx="44" ry="15" fill="#cad6d3" stroke="#3f6174" stroke-width="2"/><path fill="#bd4327" d="m48 20 8-16 2 10 12-3-16 14m9 7 13-16-1 10 11 2-20 9"/><path fill="#efb74e" stroke="#c88131" stroke-width="2" d="M12 44l8-13 6 1 5-10 7 1 7-10 12 7-3 10-11 4-6 9-11 2-6 5zm19 7 8-10 8 2 5-11 9 1 4-5 8 7-5 10-9 1-6 7z"/><path fill="#618044" d="M50 49q-5-21-30-29 6 17 30 29"/><path stroke="#fff0a3" stroke-width="3" d="m37 28 8-5m2 23 8-7m-34 1 5-3"/>',
+bowl.replace('#ae3827','#254b5c').replace('#84261e','#102b40')+'<path d="M14 29q7-15 21-5t22-1 18 7m-61 3q7-15 21-5t22-1 18 7M21 35q10-10 22-1t21-4" fill="none" stroke="#efd6a1" stroke-width="2.6"/><path d="M54 29q-3-18 16-14l6 11z" fill="#fff8ed" stroke="#e58f81" stroke-width="3"/><path d="M26 23l13 4m-7-10 11 2m-1 11 6-9" stroke="#497345" stroke-width="5"/>',
+'<ellipse cx="45" cy="46" rx="43" ry="14" fill="#bdcfc9"/><g fill="#d99140" stroke="#a25926" stroke-width="2"><path d="m31 30 4-13 25-9 17 8 2 15-19 10z"/><path d="m10 43 3-16 23-9 19 10-1 17-24 8z"/></g><path d="m19 28 16-7 15 7-19 8z" fill="#fff3ce"/><path d="m29 28 3-2m4 4 4-3m-8 12-2 10m28-21 10-7m-8 11 9-6" stroke="#a7612b" stroke-width="2"/>',
+'<path d="M5 30q3 29 40 29t40-29" fill="#749297"/><ellipse cx="45" cy="30" rx="40" ry="15" fill="#f5e6c7" stroke="#577781" stroke-width="2"/><path d="M12 33 44 11 32 35 65 14 51 37 75 28M19 24l44 14-17-23" stroke="#dec999" fill="none" stroke-width="5"/><path d="M22 32 51 13 39 38 64 21M33 17l24 17 11-8" fill="none" stroke="#dd6735" stroke-width="3"/><path d="M20 28 54 39 68 26M41 16 29 34 62 17" stroke="#fffdec" stroke-width="4" fill="none"/>'
+];
+const $=s=>document.querySelector(s), main=$('#main');
+const icon=i=>'<svg class="art" aria-hidden="true" viewBox="0 0 90 68">'+art[i]+'</svg>';
+const jp=s=>s?'<span class="jp" lang="ja">'+s+'</span>':'';
+const group=s=>'<div class="group over">'+s+'</div>';
+const child='<aside class="note"><b>For little ones</b><p>Offer soft rice, tender carrots, steamed squash, short noodles or fully cooked custard if the ingredients are familiar. Skip mochi, even softened in soup, and whole beans because of choking risk.</p><p>Choose fully cooked seafood and eggs for young children and pregnant guests. Keep a separate plate of vegetable rolls, cooked shrimp and tamago.</p></aside>';
+function menu(recipes){
+return '<h2>'+(recipes?'Recipes':'The menu')+'</h2><p class="intro">'+(recipes?'Six recipes adapted from Just One Cookbook. Start with 3½ liters of dashi for the soup, custard, noodles and dipping sauce.':'Start with sushi and New Year’s sides, then serve the soup and custard. Finish with hot soba and freshly fried tempura.')+'</p>'+
+(recipes?'':group('From the kitchen'))+
+dishes.map(([id,name,j,desc,qty,time],i)=>`<a class="dish" href="#${id}">${icon(i)}<div><h3>${name}${jp(j)}</h3><p>${desc}</p><span class="qty">${qty}${recipes?' · '+time:''}</span></div><svg class="chev" viewBox="0 0 16 20" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="m5 4 6 6-6 6"/></svg></a>`).join('')+
+(recipes?'<p class="note">Making several dishes? The <a href="#timing">cooking timeline</a> includes the dashi portions and what to prep ahead.</p>':group('Sushi & prepared sides')+sides.map(([name,j,d])=>`<div style="padding:16px 0;border-bottom:1px solid var(--rule)"><h3>${name}${jp(j)}</h3><p class="sub" style="margin-top:6px">${d}</p></div>`).join('')+child)}
+const list=s=>s.split('|').map(t=>'<li>'+t+'</li>').join('');
+function recipe(i){
+let [id,name,j,desc,qty,time,url,ing,steps,tip]=dishes[i],next=dishes[i+1];
+return `<article class="recipe"><a href="#recipes">← All recipes</a><div class="row title"><div><h2>${name}</h2>${jp(j)}</div>${icon(i)}</div><div class="over">${qty} · ${time}</div><p class="intro">${desc}.</p><h3>Ingredients</h3><ul>${list(ing)}</ul>${i===2?'<aside class="note"><b>Tentsuyu dipping sauce</b><p>'+tip+'</p></aside>':''}<h3>Method</h3><ol>${list(steps)}</ol>${i===2?'':'<p class="note">'+tip+'</p>'}<p class="sub" style="margin-top:22px">Adapted from <a href="https://www.justonecookbook.com/${url}/">Just One Cookbook</a>${i===2?' and its <a href="https://www.justonecookbook.com/vegetable-tempura/">vegetable tempura recipe</a>':''}.</p><div class="row next"><a href="#menu">Menu</a><a href="#${next?next[0]:'timing'}">${next?next[1]:'Timeline'} →</a></div></article>`
+}
+const key='oshogatsu-2027-v1';
+let checked=new Set(),persist=true,hide=false;
+try{checked=new Set(JSON.parse(localStorage.getItem(key)||'[]'))}catch{persist=false}
+function shopping(){
+return `<h2>Shopping list</h2><p class="intro"><a href="https://www.japanvillage.com/eat-drink">Sunrise Mart</a> · Japan Village, Industry City</p>
+<details><summary>Shopping tips</summary><p>Look for plain rectangular kiri mochi for soup, ready-seasoned inari pockets and frozen straightened shrimp (伸ばし海老) for tempura. Check the yield and salt on your dashi packet.</p><p>Ask about a small osechi assortment before buying individual sides. Get the sushi close to mealtime and keep it cold. Check holiday hours and availability with the store.</p><p>At home, check for six ramekins, foil, a large pot with a lid, a fine sieve, a frying thermometer and a draining rack.</p></details>
+<details><summary>Estimated budget · $215–325</summary><p>Planning estimates for six adults, including pantry staples. Store prices may vary.</p>${['Produce|$30–45','Shrimp, chicken & eggs|$35–45','Rice, soba, mochi & inari|$25–35','Dashi & seasonings|$35–55','Frying supplies|$15–25','Prepared sushi|$40–65','Osechi & fish cakes|$35–55'].map(t=>'<div class="row cost"><span>'+t.replace('|','</span><span>')+'</span></div>').join('')}</details>
+<div class="tools"><b aria-live="polite" id="count"></b><button class="minor" id="filter"></button><button class="minor" id="reset">Reset</button></div><progress aria-label="Shopping progress"></progress><small id="storage"></small>
+${shop.map(([g,items])=>'<section>'+group(g)+items.split('\n').map(line=>{let [name,j,qty]=line.split('|');return `<label><input type="checkbox" value="${name}" ${checked.has(name)?'checked':''}><span>${name}${jp(j)}</span><span>${qty}</span></label>`}).join('')+'</section>').join('')}<p id="done" class="note" hidden>All done. Your list is complete.</p>`
+}
+function progress(save){
+if(save)try{localStorage.setItem(key,JSON.stringify([...checked]))}catch{persist=false}
+let inputs=[...main.querySelectorAll('input')],n=inputs.filter(x=>x.checked).length;
+$('#count').textContent=n+' of '+inputs.length+' checked';
+$('#filter').textContent=hide?'Show all':'Hide checked';
+$('#storage').textContent=persist?'Saved on this device only.':'Checks will last for this session only.';
+$('progress').max=inputs.length;$('progress').value=n;
+inputs.forEach(x=>x.parentElement.hidden=hide&&x.checked);
+main.querySelectorAll('section').forEach(s=>s.hidden=!s.querySelector('label:not([hidden])'));
+$('#done').hidden=n!==inputs.length;
+}
+function render(){
+let hash=location.hash.slice(1),i=dishes.findIndex(d=>d[0]===hash),tab=i>=0?'recipes':['shopping','recipes','timing'].includes(hash)?hash:'menu';
+document.body.classList.toggle('inner',tab!=='menu');
+document.querySelectorAll('nav a').forEach(a=>a.hash==='#'+tab?a.setAttribute('aria-current','page'):a.removeAttribute('aria-current'));
+main.innerHTML=i>=0?recipe(i):tab==='shopping'?shopping():tab==='timing'?'<h2>Cooking timeline</h2><p class="intro">Count backward from the time you want to sit down together.</p>'+plan.map(([name,rows])=>group(name)+rows.map(([t,d])=>'<div class="time"><b>'+t+'</b><p>'+d+'</p></div>').join('')).join('')+child:menu(tab==='recipes');
+if(tab==='shopping'){
+progress(false);
+$('#filter').onclick=()=>{hide=!hide;progress(false)};
+$('#reset').onclick=()=>{if(checked.size&&confirm('Clear all checks on this device?')){checked.clear();hide=false;render();progress(true)}};
+}
+document.title=(i>=0?dishes[i][1]+' · ':'')+'Japanese New Year · January 1, 2027';
+window.scrollTo(0,0)
+}
+main.onchange=e=>{let x=e.target;if(x.type==='checkbox'){x.checked?checked.add(x.value):checked.delete(x.value);progress(true)}};
+window.onhashchange=render;
+document.querySelector('nav').onclick=e=>{if(e.target.hash===location.hash)window.scrollTo(0,0)};
+$('#share').onclick=async()=>{
+let url=location.href;
+if(navigator.share)try{await navigator.share({title:document.title,url});return}catch(e){if(e.name==='AbortError')return}
+try{await navigator.clipboard.writeText(url);$('#toast').textContent='Link copied';setTimeout(()=>$('#toast').textContent='',2300)}catch{prompt('Copy this link',url)}
+};
+render();
+</script>
+</body>
+</html>
